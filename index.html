@@ -8,49 +8,51 @@
     <meta name="description"
         content="Профессиональный преподаватель русского языка как иностранного. Индивидуальные занятия, подготовка к экзамену ТРКИ. Учебная атмосфера без страха ошибиться.">
     <link rel="icon" href="images/samovar.png" type="image/png">
-    <meta name="theme-color" content="#005B4F">
+    <meta name="theme-color" content="#7A2E55">
     <meta property="og:title" content="Преподаватель РКИ - Обучение иностранцев">
     <meta property="og:description" content="От первого слова до свободного общения. Индивидуальный подход.">
     <meta property="og:image" content="images/pexels-freestocks-291760.jpg">
-
+    <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
-    <header>
-        <a href="#content">Перейти к основному содержанию</a>
-        <h1 style="color: #005B4E;">Русский язык для иностранцев: от первого слова до свободного общения</h1>
+<body class="page">
+    <header class="header">
+        <a class="skip-link" href="#content">Перейти к основному содержанию</a>
+        <h1 class="header__title">Русский язык для иностранцев: от первого слова до свободного общения</h1>
 
-        <nav aria-label="Основная навигация">
+        <nav class="menu menu--pages" aria-label="Основная навигация">
             <p>Навигация по страницам:</p>
-            <ul>
-                <li><a href="index.html">О преподавателе</a></li>
-                <li><a href="lessons.html">Занятия и запись</a></li>
+            <ul class="menu__list">
+                <li class="menu__item"><a class="menu__link" href="index.html" aria-current="page">О преподавателе</a></li>
+                <li class="menu__item"><a class="menu__link" href="lessons.html">Занятия и запись</a></li>
             </ul>
         </nav>
 
-        <nav aria-label="Навигация по странице">
+        <nav class="menu menu--sections" aria-label="Навигация по странице">
             <p>Навигация по разделам:</p>
-            <ul>
-                <li><a href="#about_me">О преподавателе</a></li>
-                <li><a href="#education">Образование</a></li>
-                <li><a href="#for_whom">Кому подойдут занятия</a></li>
-                <li><a href="#methods">Методика преподавания</a></li>
+            <ul class="menu__list">
+                <li class="menu__item"><a class="menu__link" href="#about_me">О преподавателе</a></li>
+                <li class="menu__item"><a class="menu__link" ref="#education">Образование</a></li>
+                <li class="menu__item"><a class="menu__link" href="#for_whom">Кому подойдут занятия</a></li>
+                <li class="menu__item"><a class="menu__link" href="#methods">Методика преподавания</a></li>
             </ul>
         </nav>
     </header>
 
-    <main id="content">
-        <blockquote>
+    <main class="content" id="content">
+        <div class="hero">
+        <blockquote class="hero__quote">
             <p>Русский язык неисчерпаемо богат и все обогащается с быстротой поражающей</p>
         </blockquote>
-        <figure>
-            <img src="images/gorky_maksim.jpg"
+        <figure class="hero__figure">
+            <img class="hero__image" src="images/gorky_maksim.jpg"
                 alt="Максим Горький сидит на стуле, сложив руки на коленях и смотря в камеру" width="300" height="291">
-            <figcaption>М.Горький, великий русский писатель</figcaption>
+            <figcaption class="hero__caption">М.Горький, великий русский писатель</figcaption>
         </figure>
+        </div>
 
-        <section id="about_me">
-            <h2 style="color: #005B4E;">О преподавателе</h2>
+        <section class="section" id="about_me">
+            <h2 class="section__title">О преподавателе</h2>
             <p>Здравствуйте! Меня зовут <strong>Ксения</strong>. Я дипломированный преподаватель русского языка как
                 иностранного (<abbr title="Русский язык как иностранный">РКИ</abbr>).</p>
 
@@ -65,32 +67,33 @@
                 это неотъемлемая часть пути к свободному общению.</p>
         </section>
 
-        <section id="education">
-            <h2 style="color: #005B4E;">Образование и квалификация</h2>
-            <p>В 2026 году я получила высшее образование в ГАУО МГПУ по специальности «Филология»,
+        <section class="section" id="education">
+            <h2 class="section__title">Образование и квалификация</h2>
+            <ul class="cards">
+            <li class="cards__item">В 2026 году я получила высшее образование в ГАУО МГПУ по специальности «Филология»,
                 направление «Преподавание филологических дисциплин (английского языка и русского языка как
-                иностранного)».</p>
-            <p>В 2023 году я получила диплом о профессиональной переподготовке по направлению
-                <strong>«Аналитика лингвообразовательных данных»</strong> от проекта «Цифровые кафедры».
-            </p>
-            <p>В 2024 году я получила диплом о повышении квалификации по направлению <strong>«Цифровой
-                    сторителлинг»</strong>.</p>
+                иностранного)».</li>
+            <li class="cards__item">В 2023 году я получила диплом о профессиональной переподготовке по направлению
+                <strong>«Аналитика лингвообразовательных данных»</strong> от проекта «Цифровые кафедры». </li>
+            <li class="cards__item">В 2024 году я получила диплом о повышении квалификации по направлению <strong>«Цифровой
+                    сторителлинг»</strong>.</li>
+            </ul>
         </section>
 
-        <section id="for_whom">
-            <h2 style="color: #005B4E;">Кому подойдут мои занятия</h2>
+        <section class="section" id="for_whom">
+            <h2 class="section__title">Кому подойдут мои занятия</h2>
             <p>Я работаю со взрослыми учениками с разными целями. Занятия будут полезны, если вы:</p>
-            <ul>
-                <li><strong>Переехали в Россию</strong> и хотите быстрее адаптироваться к новой среде.</li>
-                <li><strong>Готовитесь к экзамену</strong> (ТРКИ, поступление в ВУЗ) и вам нужна системная подготовка.
+            <ul class="cards">
+                <li class="cards__item"><strong>Переехали в Россию</strong> и хотите быстрее адаптироваться к новой среде.</li>
+                <li class="cards__item"><strong>Готовитесь к экзамену</strong> (ТРКИ, поступление в ВУЗ) и вам нужна системная подготовка.
                 </li>
-                <li><strong>Просто любите русскую культуру</strong> и мечтаете читать книги или смотреть фильмы в
+                <li class="cards__item"><strong>Просто любите русскую культуру</strong> и мечтаете читать книги или смотреть фильмы в
                     оригинале.</li>
             </ul>
         </section>
 
-        <section id="methods">
-            <h2 style="color: #005B4E;">Методика и подготовка к экзаменам</h2>
+        <section class="section" id="methods">
+            <h2 class="section__title">Методика и подготовка к экзаменам</h2>
 
             <p>В основе моих занятий лежит <strong>коммуникативный подход</strong>. Это значит, что мы сразу учимся
                 использовать язык в реальных жизненных ситуациях. На уроках мы много говорим, слушаем живую речь и
@@ -108,19 +111,22 @@
             <p><em>Ближайший экзамен можно сдать <time datetime="2026-11-12">12 ноября 2026 года</time>.</em></p>
         </section>
 
-        <section style="background-color: #005B4E; color: #FFFFFF;">
-            <h2>Готовы сделать первый шаг?</h2>
+        <section class="section section--accent">
+            <h2 class="section__title">Готовы сделать первый шаг?</h2>
             <p>На второй странице вас ждет подробное описание того, как проходят занятия, ответы на частые вопросы и
                 удобная форма записи на бесплатное пробное занятие.</p>
-            <p><a href="lessons.html" style="color: #4EADA0;"><strong>Перейти к занятиям и записи</strong></a></p>
+            <p><a class="button" href="lessons.html"><strong>Перейти к занятиям и записи</strong></a></p>
         </section>
 
     </main>
 
-    <footer>
+    <footer class="footer">
         <p>Свяжитесь со мной: <span aria-hidden="true">✉️</span> <a href="mailto:example@mail.ru">example@mail.ru</a>
         </p>
     </footer>
+
+    <a class="to-top" href="#content">Наверх</a>
+
 </body>
 
 </html>
