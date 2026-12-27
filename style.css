@@ -175,7 +175,6 @@
     gap: var(--space-s);
     padding-block: var(--space-m);
     background-color: var(--color-surface);
-    border-block-end: 0.25rem solid var(--color-mark);
   }
 
   .header__title { 
@@ -288,16 +287,6 @@
     border-radius: var(--radius);
     background-color: var(--color-surface);
   }
-
-  .cards__item::before {
-    content: "";
-    position: absolute;
-    inset-block-start: 0;
-    inset-inline-end: var(--space-s);
-    inline-size: 1.25rem;
-    block-size: 0.5rem;
-    background-color: var(--color-mark);
-  }
   
   .table-wrap { overflow-x: auto; }
 
@@ -352,4 +341,52 @@
   }
   .faq__question:active { 
     color: var(--color-hover); 
+  }
+
+  .form__row { 
+    display: flex; flex-direction: column; gap: var(--space-2xs); 
+  }
+
+  .form__field {
+    inline-size: 100%;
+    min-inline-size: 0;
+    min-block-size: var(--target);
+    padding: var(--space-2xs) var(--space-s);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    color: var(--color-text);
+    background-color: var(--color-field);
+    transition: border-color var(--duration), background-color var(--duration);
+  }
+
+  textarea.form__field { resize: vertical; }
+  .form__field:hover { 
+    border-color: var(--color-accent);
+  }
+  .form__field:active { 
+    background-color: var(--color-surface); 
+  }
+  .form__field:user-invalid { 
+    border: 2px solid var(--color-error); 
+  }
+  .form__field:disabled { 
+    opacity: 0.5; cursor: not-allowed; 
+  }
+
+  .form__group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-s);
+    min-inline-size: 0;
+    padding: var(--space-2xs) var(--space-s);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+  }
+
+  .form__option {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2xs);
+    min-block-size: var(--target);
+    accent-color: var(--color-accent);
   }
