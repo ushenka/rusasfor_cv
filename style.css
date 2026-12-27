@@ -436,7 +436,7 @@
 
   .booking {
     display: grid;
-    gap: var(--space-m);
+    gap: gap: clamp(3rem, 8vi, 5rem);
     align-items: start;
   }
   .booking__form {
@@ -603,6 +603,11 @@
 
   .header .visually-hidden:focus-visible, .header .skip-link:focus-visible { 
     color: var(--color-accent); 
+  }
+
+  .header .visually-hidden, .header .skip-link {
+    color: var(--color-accent);
+    background-color: var(--color-bg);
   }
 
   .section--accent a:focus-visible {
