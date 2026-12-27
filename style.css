@@ -436,7 +436,7 @@
 
   .booking {
     display: grid;
-    gap: gap: clamp(3rem, 8vi, 5rem);
+    gap: clamp(3rem, 8vi, 5rem);
     align-items: start;
   }
   .booking__form {
