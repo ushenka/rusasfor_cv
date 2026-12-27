@@ -7,7 +7,7 @@
   <title>Занятия по РКИ - Пробное занятие и запись</title>
   <meta name="description"
     content="Расписание пробных онлайн-занятий для иностранцев, изучающих русский язык. Узнайте, как проходят уроки, и запишитесь на бесплатное пробное занятие.">
-  <link rel="icon" href="assets/images/samovar.png" type="image/png">
+  <link rel="icon" href="assets/images/bear.png" type="image/png">
   <meta name="theme-color" content="#7A2E55">
   <meta property="og:title" content="Занятия по РКИ - Пробное занятие">
   <meta property="og:description" content="Узнайте, как проходят занятия, и запишитесь на бесплатный пробный урок.">
@@ -42,7 +42,7 @@
 
         <section class="section" id="trial_lesson">
             <h2 class="section__title">Пробное занятие</h2>
-            <p>Один час, на котором Вы познакомитесь с Вашим будущим преподавателем РКИ. Сделай первый шаг и начни обучение с
+            <p>Один час, на котором Вы познакомитесь с Вашим будущим преподавателем РКИ. Сделайте первый шаг и начните обучение с
             первого занятия.</p>
 
             <h3>Как проходит занятие</h3>
@@ -94,74 +94,79 @@
             </details>
             <details class="faq__item" name="faq">
                 <summary class="faq__question">Что делать, если подходящей даты для записи на занятие нет?</summary>
-                <p>Напишите преподавателю одним из способов, указанных выше, чтобы выбрать подходящие для Вас дату и время.
+                <p>Напишите преподавателю на почту example@mail.ru, чтобы выбрать подходящие для Вас дату и время.
                 </p>
             </details>
         </section>
 
-        <section class="section" id="booking">
-            <h2 class="section__title">Оставить заявку</h2>
-            <form class="form" action="https://example.org/signup" method="post">
-                <div class="form__row">
-                    <label class="form__label" for="user_name">Имя (обязательное поле)</label>
-                    <input class="form__field" type="text" class="form__field" id="user_name" name="user_name" autocomplete="name" required>
-                </div>
-                <div class="form__row">
-                    <label class="form__label" for="telephone">Телефон в формате +7(XXX)XXX-XX-XX</label>
-                    <input class="form__field" type="tel" id="telephone" name="telephone" autocomplete="tel" placeholder="+7(999)999-99-99" pattern="\+7[0-9]{10}"
-                    title="Знак + и 11 цифр без пробелов">
-                <div class="form__row">
-                    <label class="form__label" for="email">Электронная почта (обязательное поле)</label>
-                    <input class="form__field" type="email" id="email" name="email" autocomplete="email" required>
-                </div>
-                <div class="form__row">
-                    <label class="form__label" for="date">Дата записи</label>
-                    <input class="form__field" type="date" id="date" name="date" min="2026-10-16">
-                </div>
-                <div class="form__row">
-                    <label class="form__label" for="experience">Какой у Вас уровень РКИ?</label>
-                    <select class="form__field" id="experience" name="experience">
-                        <option value="A1">А0-А1</option>
-                        <option value="B1">А2-В1</option>
-                        <option value="B2">В2-С1</option>
-                </select>
-                </div>
-                <div class="form__row">
-                    <fieldset class="form__group">
-                        <legend class="form__legend">Приоритетный способ связи</legend>
-                        <label class="form__label"><input type="radio" name="app" value="telephone"> По номеру телефона</label>
-                        <label class="form__label"><input type="radio" name="app" value="email"> По почте</label>
-                    </fieldset>
-                </div>
-                <div class="form__row">
-                    <label class="form__label" for="goal">Цель изучения РКИ</label>
-                    <input class="form__field" type="text" id="goal" name="goal" list="goals">
-                </div>
-                <datalist id="goals">
-                    <option value="Экзамен"></option>
-                    <option value="Ежедневное общение"></option>
-                    <option value="Бизнес"></option>
-                </datalist>
-                <div class="form__row">
-                    <label class="form__label" for="message">Ваш запрос (не более 250 символов)</label>
-                    <textarea class="form__field" id="message" name="message" rows="3" maxlength="250"></textarea>
-                </div>
-                <button class="button" type="submit">Отправить</button>
-            </form>
-        </section>
+        <div class="booking">
+            <section class="section booking__form" id="booking">
+                <h2 class="section__title">Оставить заявку</h2>
+                <form class="form" action="https://example.org/signup" method="post">
+                    <div class="form__row">
+                        <label class="form__label" for="user_name">Имя (обязательное поле)</label>
+                        <input class="form__field" type="text" id="user_name" name="user_name" autocomplete="name" required>
+                    </div>
+                    <div class="form__row">
+                        <label class="form__label" for="telephone">Номер телефона</label>
+                        <input class="form__field" type="tel" id="telephone" name="telephone" autocomplete="tel" placeholder="+71234567890" pattern="\+7[0-9]{10}"
+                        title="Знак + и 11 цифр без пробелов">
+                    </div>
+                    <div class="form__row">
+                        <label class="form__label" for="email">Электронная почта (обязательное поле)</label>
+                        <input class="form__field" type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+                    <div class="form__row">
+                        <label class="form__label" for="date">Дата записи</label>
+                        <input class="form__field" type="date" id="date" name="date" min="2026-12-28">
+                    </div>
+                    <div class="form__row">
+                        <label class="form__label" for="experience">Какой у Вас уровень РКИ?</label>
+                        <select class="form__field" id="experience" name="experience">
+                            <option value="A1">А0-А1</option>
+                            <option value="B1">А2-В1</option>
+                            <option value="B2">В2-С1</option>
+                    </select>
+                    </div>
+                    <div class="form__row">
+                        <fieldset class="form__group">
+                            <legend class="form__legend">Приоритетный способ связи</legend>
+                            <label class="form__option"><input type="radio" name="app" value="telephone"> По номеру телефона</label>
+                            <label class="form__option"><input type="radio" name="app" value="email"> По почте</label>
+                        </fieldset>
+                    </div>
+                    <div class="form__row">
+                        <label class="form__label" for="goal">Цель изучения РКИ</label>
+                        <input class="form__field" type="text" id="goal" name="goal" list="goals">
+                    </div>
+                    <datalist id="goals">
+                        <option value="Экзамен"></option>
+                        <option value="Ежедневное общение"></option>
+                        <option value="Бизнес"></option>
+                    </datalist>
+                    <div class="form__row">
+                        <label class="form__label" for="message">Ваш запрос (не более 250 символов)</label>
+                        <textarea class="form__field" id="message" name="message" rows="3" maxlength="250"></textarea>
+                    </div>
+                    <button class="button" type="submit">Отправить</button>
+                </form>
+            </section>
 
-        <section class="section section--accent">
-        <h2 class="section__title">Хотите узнать больше о преподавателе?</h2>
-        <p>На главной странице вы найдете информацию об образовании, методике и подходе к обучению.</p>
-        <p><a class="button" href="index.html"><strong>Вернуться на главную страницу</strong></a></p>
-        </section>
+            <section class="section section--accent">
+            <h2 class="section__title">Хотите узнать больше о преподавателе?</h2>
+            <p>На главной странице вы найдете информацию об образовании, методике и подходе к обучению.</p>
+            <p><a class="button" href="index.html"><strong>Вернуться на главную страницу</strong></a></p>
+            </section>
+        </div>
 
     </main>
 
     <footer class="footer">
-        <p>Свяжитесь со мной: <span aria-hidden="true">✉️</span> <a href="mailto:example@mail.ru">example@mail.ru</a>
-        </p>
+        <p class="footer__motto">Учим русский без страха ошибиться</p>
+        <p>Вопросы и запись: <a href="mailto:example@mail.ru">example@mail.ru</a></p>
+        <p>© 2026 Ксения, преподаватель РКИ</p>
     </footer>
+
     <a class="to-top" href="#content">Наверх</a>
 </body>
 
