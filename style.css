@@ -117,8 +117,8 @@
     --space-s: 1rem;
     --space-m: 1.5rem;
     --space-l: 2.5rem;
-    --page: 72rem;
-    --measure: 85ch;
+    --page: 65rem;
+    --measure: 100ch;
     --radius: 0.75rem;
     --target: 2.75rem;
     --ring: 2px;
@@ -441,6 +441,12 @@
   }
   .booking__form {
     container: signup / inline-size;
+    inline-size: min(100%, 42rem);
+    margin-inline: auto;
+    padding: var(--space-m);
+    border-radius: var(--radius);
+    border-block-start: 0.25rem solid var(--color-mark);
+    background-color: var(--color-surface);
   }
 
   .form {
@@ -531,7 +537,8 @@
   }
 
   .form .button { 
-    inline-size: fit-content; 
+    inline-size: fit-content;
+    align-items: center;
   }
 
   .section--accent .button { 
