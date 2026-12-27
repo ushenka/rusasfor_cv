@@ -390,3 +390,83 @@
     min-block-size: var(--target);
     accent-color: var(--color-accent);
   }
+  .button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    justify-self: start;
+    min-block-size: var(--target);
+    padding: var(--space-2xs) var(--space-m);
+    border: 2px solid transparent;
+    border-radius: var(--radius);
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    color: var(--color-bg);
+    background-color: var(--color-accent);
+    cursor: pointer;
+    transition: background-color var(--duration), color var(--duration);
+  }
+
+  .button:hover { 
+    background-color: var(--color-hover); 
+  }
+  .button:active { 
+    color: var(--color-on-mark); background-color: var(--color-mark); 
+  }
+  .button:disabled { 
+    opacity: 0.5; cursor: not-allowed; 
+  }
+
+  .section--accent .button { 
+    color: var(--color-accent); 
+    background-color: var(--color-bg); 
+  }
+  .section--accent .button:hover { 
+    color: var(--color-text); background-color: var(--color-surface); 
+  }
+
+  .footer {
+    grid-area: footer;
+    padding-block: var(--space-m) 5rem;
+    background-color: var(--color-surface);
+  }
+  .to-top:hover { 
+    background-color: var(--color-hover); 
+  }
+  .to-top:active { 
+    color: var(--color-on-mark); 
+    background-color: var(--color-mark); 
+  }
+
+  .to-top {
+    position: fixed;
+    inset-block-end: var(--space-s);
+    inset-inline-end: var(--space-s);
+    display: flex;
+    align-items: center;
+    min-block-size: var(--target);
+    padding-inline: var(--space-s);
+    border-radius: var(--radius);
+    color: var(--color-bg);
+    background-color: var(--color-accent);
+    text-decoration: none;
+    transition: background-color var(--duration);
+  }
+  
+  @media (min-width >= 48rem) {
+    .hero { 
+      grid-template-columns: minmax(0, 1fr) 18.75rem; 
+    }
+    .form { 
+      grid-template-columns: repeat(2, minmax(0, 1fr)); 
+      align-items: end; 
+    }
+    .form__group, .form__row:last-of-type, .form .button { 
+      grid-column: 1 / -1; 
+    }
+    .section--accent { 
+      padding: var(--space-l); 
+    }
+  }
+}
