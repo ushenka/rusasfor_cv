@@ -117,8 +117,8 @@
     --space-s: 1rem;
     --space-m: 1.5rem;
     --space-l: 2.5rem;
-    --page: 64rem;
-    --measure: 68ch;
+    --page: 72rem;
+    --measure: 85ch;
     --radius: 0.75rem;
     --target: 2.75rem;
     --ring: 2px;
@@ -202,7 +202,7 @@
     background-color: var(--color-bg);
   }
 
-    .header {
+  .header {
     grid-area: header;
     display: flex;
     flex-direction: column;
@@ -291,7 +291,7 @@
       [full-start] minmax(var(--space-s), 1fr)
       [content-start] minmax(0, var(--page)) [content-end]
       minmax(var(--space-s), 1fr) [full-end];
-    gap: var(--space-l) 0;
+    gap: clamp(3rem, 8vi, 5rem) 0;
     padding-block: var(--space-l);
   }
 
@@ -530,6 +530,10 @@
     opacity: 0.5; cursor: not-allowed; 
   }
 
+  .form .button { 
+    inline-size: fit-content; 
+  }
+
   .section--accent .button { 
     color: var(--color-accent); 
     background-color: var(--color-bg); 
@@ -549,19 +553,13 @@
     padding-inline: var(--side);
     text-align: center;
     color: var(--color-light);
-    background-color: var(--color-surface);
+    background-color: var(--color-on-mark);
     border-block-start: 0.25rem solid var(--color-mark);
   }
 
   .footer a {
     color: currentColor;
   }
-
-  .footer__motto {
-    font-family: var(--font-display);
-    font-style: italic;
-    color: var(--color-mark);
-  } 
 
   .to-top {
     position: fixed;
